@@ -1,0 +1,342 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #090D0B;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+  padding: 20px 16px calc(100px + env(safe-area-inset-bottom));
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topo h1 {
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.topo h1 span {
+  color: #35D879;
+}
+
+.topo p {
+  color: #89968E;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.status {
+  color: #35D879;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.saudacao {
+  margin-bottom: 18px;
+}
+
+.saudacao h2 {
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.saudacao p,
+.texto-suave {
+  color: #A5B8AA;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.card {
+  background: #17231D;
+  border-radius: 15px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.card p {
+  color: #A5B8AA;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.tela {
+  display: none;
+}
+
+.tela.ativa {
+  display: block;
+}
+
+.km-card input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  width: 100%;
+  padding: 5px 0 12px;
+}
+
+.km-card input::placeholder {
+  color: #617168;
+}
+
+.linha {
+  height: 1px;
+  background: #35483C;
+  margin: 8px 0 18px;
+}
+
+.total {
+  color: #A5B8AA;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.total strong {
+  color: #35D879;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.pequeno {
+  min-width: 0;
+}
+
+.pequeno strong {
+  display: block;
+  font-size: 21px;
+  margin: 12px 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.pequeno small,
+.autonomia small {
+  color: #A5B8AA;
+  font-size: 12px;
+}
+
+.autonomia,
+.destaque-consumo {
+  background: #102B1D;
+}
+
+.autonomia h2,
+.destaque-consumo h2 {
+  color: #55E58D;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.anotacao textarea,
+#obsManutencao {
+  width: 100%;
+  min-height: 65px;
+  resize: vertical;
+  background: #101A14;
+  border: 1px solid #35483C;
+  border-radius: 9px;
+  color: white;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.card label {
+  display: block;
+  color: #C2D0C6;
+  font-size: 13px;
+  margin: 16px 0 7px;
+}
+
+.card input:not(.km-card input),
+.card select {
+  width: 100%;
+  min-height: 48px;
+  background: #101A14;
+  border: 1px solid #35483C;
+  border-radius: 9px;
+  color: white;
+  padding: 10px 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+.card input:focus,
+.card select:focus,
+.card textarea:focus {
+  border-color: #35D879;
+}
+
+.card input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+.resultado-litros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #102B1D;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 18px 0;
+  color: #A5B8AA;
+  font-size: 13px;
+}
+
+.resultado-litros strong {
+  color: #55E58D;
+  font-size: 20px;
+}
+
+.botao-principal {
+  width: 100%;
+  min-height: 52px;
+  background: #25B968;
+  border: none;
+  border-radius: 10px;
+  color: #07130B;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.botao-principal:active {
+  opacity: 0.8;
+}
+
+.mensagem {
+  color: #55E58D !important;
+  margin-top: 12px;
+  font-size: 13px !important;
+}
+
+.titulo-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 25px 2px 13px;
+}
+
+.titulo-lista h3 {
+  font-size: 18px;
+}
+
+.titulo-lista span {
+  color: #89968E;
+  font-size: 12px;
+}
+
+.lista-registros {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.registro {
+  background: #17231D;
+  border-radius: 12px;
+  padding: 15px;
+  border-left: 3px solid #35D879;
+}
+
+.registro-topo {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.registro-topo strong {
+  font-size: 15px;
+}
+
+.registro-topo span {
+  color: #55E58D;
+  font-weight: bold;
+}
+
+.registro p {
+  color: #A5B8AA;
+  font-size: 12px;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+.registro button {
+  background: transparent;
+  border: 1px solid #704343;
+  border-radius: 7px;
+  color: #E69A9A;
+  padding: 7px 10px;
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+.vazio {
+  background: #17231D;
+  border-radius: 12px;
+  padding: 20px;
+  color: #89968E;
+  text-align: center;
+  font-size: 13px;
+}
+
+.media-consumo {
+  color: #55E58D;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.rodape {
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #111A14;
+  border-top: 1px solid #26382C;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 10px 5px calc(10px + env(safe-area-inset-bottom));
+}
+
+.rodape button {
+  background: transparent;
+  border: none;
+  color: #89968E;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px 0;
+}
+
+.rodape button span {
+  font-size: 23px;
+}
+
+.rodape button.ativo {
+  color: #35D879;
+}
